@@ -1,0 +1,13 @@
+{
+    "method": "Linear regression + MAD",
+    "training_rows": 108,
+    "testing_rows": 36,
+    "threshold_seconds": 14.0869,
+    "detected_anomalies": [
+        109,
+        117,
+        137
+    ],
+    "matches_error_log": true,
+    "data_type": "synthetic"
+}

@@ -1,0 +1,31 @@
+{
+    "project_name": "Moshkov AGV Analytics",
+    "author": "Мошков Р. Д.",
+    "group": "4384",
+    "description": "Анализ работы наземных роботов на участке литья пластмасс",
+    "database": "SQLite",
+    "robots": 3,
+    "routes": 3,
+    "days": 8,
+    "transfers_per_day": 2,
+    "data_type": "Синтетические учебные данные",
+    "sections": [
+        "8.1 OLAP",
+        "8.2 ROLAP",
+        "8.3 MOLAP",
+        "Data Mining"
+    ],
+    "entities": [
+        "Robot",
+        "Route",
+        "Command",
+        "Location",
+        "Sensor",
+        "Measurement",
+        "Task",
+        "EnergyConsumption",
+        "Error",
+        "Operator"
+    ],
+    "expected_transfers": 144
+}
